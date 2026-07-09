@@ -5,6 +5,7 @@
       "description": "DNS toolkit",
       "externalReferences": [
         {
+          
           "comment": "from packaging metadata Project-URL: documentation",
           "type": "documentation",
           "url": "https://dnspython.readthedocs.io/en/stable/"
